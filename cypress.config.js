@@ -7,4 +7,5 @@ module.exports = defineConfig({
     },
     baseUrl: 'https://new.staging.we-mind.app/session?lang=us'
   },
+  chromeWebSecurity: false
 });
